@@ -6,6 +6,7 @@ public:
         int right = height.size() - 1;
 
         while( left <= right) {
+            
             int area = min(height[left], height[right]);
             int width = right - left;
             int value = area * width;
@@ -13,9 +14,9 @@ public:
 
             if(height[left] <= height[right]) {
                 left++;
-            } else {
+              } else {
                 right--;
-            }
+              }
         }
         return maxValue;
     }
